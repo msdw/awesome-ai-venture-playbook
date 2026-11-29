@@ -1,1 +1,4 @@
-updates: []
+updates:
+- action: sources_update
+  date: '2026-11-29T15:02:08.146003'
+  new_source_candidates: 4
