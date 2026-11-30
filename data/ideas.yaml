@@ -3391,3 +3391,289 @@ ideas:
       source: github
       discovered_at: '2026-08-22T07:40:00'
       curated: true
+
+  - id: candidate_opensae_everresearch
+    title: EverResearch
+    summary: Give your AI agent the tools to organize, check, and reproduce research
+      projects. Works with Claude Code, Codex, Cursor, Gemini CLI and more.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/OpenSAE/EverResearch
+    status: candidate
+    _meta:
+      stars: 167
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792918'
+  - id: candidate_czg86389-hub_acp-ant
+    title: ACP-Ant
+    summary: 'OpenAI / Anthropic compatible API for Google''s official Antigravity CLI
+      over ACP, plus Google AI Studio as an optional second source: multi-account, per-account
+      proxy, tool calling for agents (Codex, LangChain, Cline...)'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - aistudio
+    - antigravity
+    - gemini
+    - google-ai-studio
+    - openai-compatible
+    source: https://github.com/czg86389-hub/ACP-Ant
+    status: candidate
+    _meta:
+      stars: 110
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792940'
+  - id: candidate_abdul-rehman7826_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/Abdul-Rehman7826/ai-manus
+    status: candidate
+    _meta:
+      stars: 97
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792944'
+  - id: candidate_quyetcao_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/quyetcao/ai-manus
+    status: candidate
+    _meta:
+      stars: 95
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792947'
+  - id: candidate_gigachad-byte_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/Gigachad-byte/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792950'
+  - id: candidate_kolg123_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/Kolg123/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792953'
+  - id: candidate_thecoderrrer_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/thecoderrrer/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792956'
+  - id: candidate_willsmanuel123-creator_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/willsmanuel123-creator/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792965'
+  - id: candidate_teolimaof_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/Teolimaof/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792970'
+  - id: candidate_abdoandqsnk_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/Abdoandqsnk/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792973'
+  - id: candidate_jfpereirasantos4-arch_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/jfpereirasantos4-arch/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792976'
+  - id: candidate_hamzamostafa77772-cyber_ai-manus
+    title: ai-manus
+    summary: AI Manus is a general-purpose AI Agent system that supports running various
+      tools and operations in a sandbox environment.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - ai-agents
+    - ai-sdk
+    - anthropic
+    - chatbot
+    source: https://github.com/hamzamostafa77772-cyber/ai-manus
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-11-30T19:45:48.792978'
