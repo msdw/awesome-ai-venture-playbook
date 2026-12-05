@@ -3391,3 +3391,30 @@ ideas:
       source: github
       discovered_at: '2026-08-22T07:40:00'
       curated: true
+
+  - id: candidate_arjunkheni_autonomous-software-agency
+    title: autonomous-software-agency
+    summary: 'Three strikes and you''re fired: the AI software agency that holds every
+      agent accountable. 749 specialists, 2,071 self-tested skills, 132 security rules,
+      15 AI tools, free-AI failover, live dashboard and desktop app. Ships a secure
+      project daily. Zero keys in the repo.'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - agent-accountability
+    - agent-skills
+    - ai-agents
+    - ai-workforce
+    - autonomous-agents
+    source: https://github.com/ArjunKheni/autonomous-software-agency
+    status: candidate
+    _meta:
+      stars: 41
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-05T16:06:44.304144'
