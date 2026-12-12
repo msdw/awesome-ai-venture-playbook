@@ -3391,3 +3391,49 @@ ideas:
       source: github
       discovered_at: '2026-08-22T07:40:00'
       curated: true
+
+  - id: candidate_mofyer_google-one-tools
+    title: google-one-tools
+    summary: Google One SKU scanner and checkout launcher with a reproducible AI Pro
+      12-month EFT tutorial.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/mofyer/google-one-tools
+    status: candidate
+    _meta:
+      stars: 106
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-12T00:11:27.864131'
+  - id: candidate_ssbullock_kicad-pilot
+    title: kicad-pilot
+    summary: 99-tool KiCad 9/10 MCP engineering harness + native docked AI Chat plugin
+      for PCB & Schematic editors — Plan Mode floorplanning, Rust A* & diff-pair routing,
+      datasheet-first MCU pin swapping, and Cursor-style live Review Changes.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agent
+    - autorouter
+    - claude-code
+    - cursor
+    - eda
+    source: https://github.com/Ssbullock/kicad-pilot
+    status: candidate
+    _meta:
+      stars: 53
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-12T00:11:27.864151'
