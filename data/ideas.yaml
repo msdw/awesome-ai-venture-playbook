@@ -3391,3 +3391,149 @@ ideas:
       source: github
       discovered_at: '2026-08-22T07:40:00'
       curated: true
+
+  - id: candidate_nhtanvir_awesome-ai-dev-tools
+    title: awesome-ai-dev-tools
+    summary: awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools
+      with direct links, licenses and freshness data
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-coding
+    - ai-engineering
+    - ai-tools
+    - awesome
+    - awesome-list
+    source: https://github.com/NHTanvir/awesome-ai-dev-tools
+    status: candidate
+    _meta:
+      stars: 84
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-19T12:57:05.971643'
+  - id: candidate_noho_dayu-research
+    title: dayu-research
+    summary: AI-assisted investment research workflows, Python tools and data contracts
+      · AI 辅助投研协议、工具与数据契约
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/noho/dayu-research
+    status: candidate
+    _meta:
+      stars: 81
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-19T12:57:05.971655'
+  - id: candidate_ruffly-the-norm_py-toolbox
+    title: py-toolbox
+    summary: Our verification toolbox. The tools our desk uses before a reader's photo
+      runs. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive
+      face recognition and liveness on python for identity verification.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - biometrics
+    - computer-vision
+    - face-recognition
+    - face-sdk
+    - faceonlive
+    source: https://github.com/Ruffly-the-Norm/py-toolbox
+    status: candidate
+    _meta:
+      stars: 56
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-19T12:57:05.971658'
+  - id: candidate_loopjit_secnews-py
+    title: secnews-py
+    summary: secnews-py. Readers asked for hands-on tools mentioned in our coverage.
+      It embeds the face search widget and ai and deepfake detector widget. FaceOnLive
+      face recognition and liveness on python for identity verification.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - biometrics
+    - computer-vision
+    - face-recognition
+    - face-sdk
+    - faceonlive
+    source: https://github.com/LoopJit/secnews-py
+    status: candidate
+    _meta:
+      stars: 55
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-19T12:57:05.971660'
+  - id: candidate_hone1er_orbitscan-studio
+    title: orbitscan-studio
+    summary: Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized
+      AutoRig hardware (WIP), universal Mesh-to-CAD MCP tools, and multi-provider AI/CAD
+      connector.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - 3d-printing
+    - 3d-scanning
+    - ai-agents
+    - cad
+    - esp32
+    source: https://github.com/hone1er/orbitscan-studio
+    status: candidate
+    _meta:
+      stars: 44
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-19T12:57:05.971662'
+  - id: candidate_symboleagleseek_n8n-cloud-automation-tool
+    title: n8n-cloud-automation-tool
+    summary: n8n Cloud Automation Tool is a managed, node-based workflow platform that
+      connects apps, APIs, and AI agents through a visual builder with optional JavaScript
+      or Python code. Developers and technical teams use it to automate complex business
+      processes, sync data, and deploy AI pipelines without managing server infrastructure.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agents
+    - api
+    - automation
+    - claude-code
+    - cli
+    source: https://github.com/SymbolEagleSeek/n8n-cloud-automation-tool
+    status: candidate
+    _meta:
+      stars: 39
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-19T12:57:05.971665'
