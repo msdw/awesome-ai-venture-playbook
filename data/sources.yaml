@@ -131,3 +131,71 @@ sources:
     status: active
     added_at: "2026-08-22"
     notes: Reviewed manually — shared with the Idea Engine sources list
+
+  github_composiohq_awesome_claude_skills:
+    type: github
+    description: A curated list of awesome Claude Skills, resources, and tools for customizing
+      Claude AI workflows
+    url: https://github.com/ComposioHQ/awesome-claude-skills
+    found_by_query: awesome saas resources list
+    frequency: weekly
+    status: candidate
+    stars: 81950
+    added_at: '2026-12-20'
+  github_edostra_marketing_for_founders:
+    type: github
+    description: Practical marketing resources to get the first 10 / 100 / 1000 users
+      for your SaaS / App / Startup
+    url: https://github.com/EdoStra/Marketing-for-Founders
+    found_by_query: awesome saas resources list
+    frequency: weekly
+    status: candidate
+    stars: 7403
+    added_at: '2026-12-20'
+  github_ishanvyas22_awesome_open_source_systems:
+    type: github
+    description: ':sunglasses: A curated list of awesome Free Open Source Softwares(FOSS).'
+    url: https://github.com/ishanvyas22/awesome-open-source-systems
+    found_by_query: awesome saas resources list
+    frequency: weekly
+    status: candidate
+    stars: 694
+    added_at: '2026-12-20'
+  github_layr_labs_awesome_avs:
+    type: github
+    description: A curated list of awesome projects and resources related to AVS development
+      and EigenLayer.
+    url: https://github.com/Layr-Labs/awesome-avs
+    found_by_query: awesome saas resources list
+    frequency: weekly
+    status: candidate
+    stars: 178
+    added_at: '2026-12-20'
+  hn_50797973:
+    type: hn
+    description: 'Ask HN: Is learning a waste of time?'
+    url: https://news.ycombinator.com/item?id=50797973
+    found_by_query: AI venture building list
+    frequency: weekly
+    status: candidate
+    points: 1045
+    added_at: '2026-12-20'
+  hn_50893397:
+    type: hn
+    description: 'Show HN: Grad – open-source post-training stack for developers'
+    url: https://github.com/gradiated/grad
+    found_by_query: AI venture building list
+    frequency: weekly
+    status: candidate
+    points: 231
+    added_at: '2026-12-20'
+  hn_50891739:
+    type: hn
+    description: 'Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent
+      on the web'
+    url: https://news.ycombinator.com/item?id=50891739
+    found_by_query: startup tools curated list
+    frequency: weekly
+    status: candidate
+    points: 83
+    added_at: '2026-12-20'
