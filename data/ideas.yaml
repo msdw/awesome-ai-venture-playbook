@@ -3391,3 +3391,276 @@ ideas:
       source: github
       discovered_at: '2026-08-22T07:40:00'
       curated: true
+
+  - id: candidate_jayspiffy_gameassetstudio
+    title: GameAssetStudio
+    summary: 'Spiffy Asset Studio (formerly Game Asset Studio): free, open-source local
+      AI 2D game art. Sprites, Wan 2.2 animation, autotiles, normal-map lighting, game
+      audio, Godot 4 & Unity export and 127 MCP tools.'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - 2d-game-assets
+    - comfyui
+    - game-development
+    - gamedev
+    - godot4
+    source: https://github.com/JaySpiffy/GameAssetStudio
+    status: candidate
+    _meta:
+      stars: 547
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380194'
+  - id: candidate_bigdan947_aigcdrop-rewrite
+    title: aigcdrop-rewrite
+    summary: 论文 AIGC 检测与语义降ai。降低知网、维普、格子达等平台的 AIGC/AI 检测率
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - aigc
+    - api
+    - reduce
+    - skill
+    - tool
+    source: https://github.com/BigDan947/aigcdrop-rewrite
+    status: candidate
+    _meta:
+      stars: 204
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380214'
+  - id: candidate_capture0x_redwitness
+    title: redwitness
+    summary: 'AI penetration testing platform: find prompt injection, jailbreaks, data
+      leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified
+      evidence, client-ready reports.'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agents
+    - ai-pentesting
+    - ai-red-teaming
+    - ai-security
+    - jailbreak
+    source: https://github.com/capture0x/redwitness
+    status: candidate
+    _meta:
+      stars: 191
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380217'
+  - id: candidate_pddamq_reelflow
+    title: ReelFlow
+    summary: Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools
+      | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor
+      MCP
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agent
+    - ai-video
+    - bilibili
+    - douyin
+    - douyin-cli
+    source: https://github.com/pddamq/ReelFlow
+    status: candidate
+    _meta:
+      stars: 133
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380220'
+  - id: candidate_mofyer_google-one-tools
+    title: google-one-tools
+    summary: Google One SKU scanner and checkout launcher with a reproducible AI Pro
+      12-month EFT tutorial.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/mofyer/google-one-tools
+    status: candidate
+    _meta:
+      stars: 119
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380228'
+  - id: candidate_jbruchon_yt-dlp-enhanced
+    title: yt-dlp-enhanced
+    summary: A downloader made to be the best possible tool rather than virtue signal
+      about AI and piracy. Despite not taking ourselves seriously, we take code seriously.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/jbruchon/yt-dlp-enhanced
+    status: candidate
+    _meta:
+      stars: 119
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380233'
+  - id: candidate_hooosberg_sop.md
+    title: SOP.md
+    summary: 'RFC 2119 plain-text workflow contract, time-decaying routing (trails.log)
+      & 7-tool MCP server for AI agents · Report DOI: 10.5281/zenodo.25184179'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - agent-skills
+    - agents-md
+    - agentskills
+    - ai-agents
+    - claude-code
+    source: https://github.com/hooosberg/SOP.md
+    status: candidate
+    _meta:
+      stars: 114
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380235'
+  - id: candidate_dipeshbisen_viral-clipper-by-mrbitblox
+    title: viral-clipper-by-mrbitblox
+    summary: AI powered clipping tool.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/DipeshBisen/viral-clipper-by-mrbitblox
+    status: candidate
+    _meta:
+      stars: 95
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380242'
+  - id: candidate_ritonchain_awesome-gpt-6.3-astra-trading
+    title: awesome-gpt-6.3-astra-trading
+    summary: 'Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click
+      prompts, 1,100+ MCP servers & 1,050+ free tools.'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agents
+    - gpt-6
+    - trading
+    source: https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading
+    status: candidate
+    _meta:
+      stars: 93
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380246'
+  - id: candidate_fermat-r_zhongshu
+    title: zhongshu
+    summary: AI-powered virtual user interviews and product research platform with persona
+      simulation and 12 analysis tools.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/Fermat-R/zhongshu
+    status: candidate
+    _meta:
+      stars: 91
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380248'
+  - id: candidate_nhtanvir_awesome-ai-dev-tools
+    title: awesome-ai-dev-tools
+    summary: awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools
+      with direct links, licenses and freshness data
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-coding
+    - ai-engineering
+    - ai-tools
+    - awesome
+    - awesome-list
+    source: https://github.com/NHTanvir/awesome-ai-dev-tools
+    status: candidate
+    _meta:
+      stars: 88
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380250'
+  - id: candidate_ssbullock_kicad-pilot
+    title: kicad-pilot
+    summary: 99-tool KiCad 9/10 MCP engineering harness + native docked AI Chat plugin
+      for PCB & Schematic editors — Plan Mode floorplanning, Rust A* & diff-pair routing,
+      datasheet-first MCU pin swapping, and Cursor-style live Review Changes.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agent
+    - autorouter
+    - claude-code
+    - cursor
+    - eda
+    source: https://github.com/Ssbullock/kicad-pilot
+    status: candidate
+    _meta:
+      stars: 88
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-21T16:20:44.380253'

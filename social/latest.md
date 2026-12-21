@@ -1,15 +1,15 @@
-# Social posts — 2026-08-22
+# Social posts — 2026-12-21
 
 Copy-paste ready. Review before publishing.
 
 ## LinkedIn
 
 ```
-This week in Awesome AI Venture Playbook (2026-08-22):
+This week in Awesome AI Venture Playbook (2026-12-21):
 
-→ Shared repository context ledger for AI coding tools — Keeps one durable record per repository — architecture notes, feature specs, open decisions and handoff summaries — that any AI coding tool reads and updates, so context survives switching tools or sessions.
-→ Tool-schema compression proxy for agent stacks — Sits between an agent and its tool servers and serves a compact index of available tools, expanding a full schema only when the agent actually selects one, so tool discovery stops consuming most of the context window.
-→ Reversible execution layer for AI agents — A runner that snapshots every file and shell action an agent takes so any run can be rolled back in one command, making it safe to let agents act on a real working tree instead of a sandbox copy.
+→ GameAssetStudio — Spiffy Asset Studio (formerly Game Asset Studio): free, open-source local AI 2D game art. Sprites, Wan 2.2 animation, autotiles, normal-map lighting, game audio, Godot 4 & Unity export and 127 MCP tools.
+→ aigcdrop-rewrite — 论文 AIGC 检测与语义降ai。降低知网、维普、格子达等平台的 AIGC/AI 检测率
+→ redwitness — AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.
 
 Every entry is scored, structured, and hype-free.
 Full list: https://github.com/msdw/awesome-ai-venture-playbook
@@ -21,9 +21,9 @@ The whole series: https://msdw.github.io/awesome-ai-hub/
 ```
 This week's top AI ideas, scored and structured — no hype:
 
-→ Shared repository context ledger for AI coding tools
-→ Tool-schema compression proxy for agent stacks
-→ Reversible execution layer for AI agents
+→ GameAssetStudio
+→ aigcdrop-rewrite
+→ redwitness
 
 https://github.com/msdw/awesome-ai-venture-playbook
 ```
