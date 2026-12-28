@@ -3391,3 +3391,278 @@ ideas:
       source: github
       discovered_at: '2026-08-22T07:40:00'
       curated: true
+
+  - id: candidate_vunokfertoas_artex
+    title: artex
+    summary: 'artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic,
+      MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-pentest
+    - artex
+    - autonomous-agents
+    - docker
+    - golang
+    source: https://github.com/vunokfertoas/artex
+    status: candidate
+    _meta:
+      stars: 578
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074151'
+  - id: candidate_bigdan947_aigcdrop-rewrite
+    title: aigcdrop-rewrite
+    summary: 论文 AIGC 检测与语义降ai。降低知网、维普、格子达等平台的 AIGC/AI 检测率
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - aigc
+    - api
+    - reduce
+    - skill
+    - tool
+    source: https://github.com/BigDan947/aigcdrop-rewrite
+    status: candidate
+    _meta:
+      stars: 309
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074169'
+  - id: candidate_joranemla_system-prompts-ai-tools
+    title: system-prompts-ai-tools
+    summary: What is this archive?
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai
+    - archive
+    - dataset
+    - llm
+    - prompt
+    source: https://github.com/joranemla/system-prompts-ai-tools
+    status: candidate
+    _meta:
+      stars: 206
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074173'
+  - id: candidate_imagine-art_creativeworkshop-for-agents
+    title: CreativeWorkshop-for-Agents
+    summary: 'Creative tools for Claude and AI agents: a free, offline MCP server for
+      image and video editing, background removal, audio, PDF, SVG, 3D and fonts.'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - agent-tools
+    - audio-processing
+    - background-removal
+    - claude-code
+    - claude-code-skills
+    source: https://github.com/imagine-art/CreativeWorkshop-for-Agents
+    status: candidate
+    _meta:
+      stars: 138
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074176'
+  - id: candidate_pddamq_reelflow
+    title: ReelFlow
+    summary: Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools
+      | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor
+      MCP
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agent
+    - ai-video
+    - bilibili
+    - douyin
+    - douyin-cli
+    source: https://github.com/pddamq/ReelFlow
+    status: candidate
+    _meta:
+      stars: 136
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074179'
+  - id: candidate_mofyer_google-one-tools
+    title: google-one-tools
+    summary: Google One SKU scanner and checkout launcher with a reproducible AI Pro
+      12-month EFT tutorial.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/mofyer/google-one-tools
+    status: candidate
+    _meta:
+      stars: 121
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074182'
+  - id: candidate_hooosberg_sop.md
+    title: SOP.md
+    summary: 'RFC 2119 plain-text workflow contract, time-decaying routing (trails.log)
+      & 7-tool MCP server for AI agents · Report DOI: 10.5281/zenodo.25184179'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - agent-skills
+    - agents-md
+    - agentskills
+    - ai-agents
+    - claude-code
+    source: https://github.com/hooosberg/SOP.md
+    status: candidate
+    _meta:
+      stars: 120
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074185'
+  - id: candidate_brjs0027-coder_novel-writing-toolkit
+    title: novel-writing-toolkit
+    summary: 写作室 · 執筆室 · Writing Room ｜连接自己的 AI 写小说、逐段改稿、对比版本、手机批注。内含 21 套中日英写作 Skill，支持
+      Codex、Claude Code、Antigravity 和 Ollama。
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/brjs0027-coder/novel-writing-toolkit
+    status: candidate
+    _meta:
+      stars: 109
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074192'
+  - id: candidate_noho_dayu-research
+    title: dayu-research
+    summary: AI-assisted investment research workflows, Python tools and data contracts
+      · AI 辅助投研协议、工具与数据契约
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    source: https://github.com/noho/dayu-research
+    status: candidate
+    _meta:
+      stars: 107
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074196'
+  - id: candidate_ritonchain_awesome-gpt-6.3-astra-trading
+    title: awesome-gpt-6.3-astra-trading
+    summary: 'Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click
+      prompts, 1,100+ MCP servers & 1,050+ free tools.'
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agents
+    - gpt-6
+    - trading
+    source: https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading
+    status: candidate
+    _meta:
+      stars: 102
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074199'
+  - id: candidate_nhtanvir_awesome-ai-dev-tools
+    title: awesome-ai-dev-tools
+    summary: awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools
+      with direct links, licenses and freshness data
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-coding
+    - ai-engineering
+    - ai-tools
+    - awesome
+    - awesome-list
+    source: https://github.com/NHTanvir/awesome-ai-dev-tools
+    status: candidate
+    _meta:
+      stars: 95
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074201'
+  - id: candidate_ssbullock_kicad-pilot
+    title: kicad-pilot
+    summary: 99-tool KiCad 9/10 MCP engineering harness + native docked AI Chat plugin
+      for PCB & Schematic editors — Plan Mode floorplanning, Rust A* & diff-pair routing,
+      datasheet-first MCU pin swapping, and Cursor-style live Review Changes.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agent
+    - autorouter
+    - claude-code
+    - cursor
+    - eda
+    source: https://github.com/Ssbullock/kicad-pilot
+    status: candidate
+    _meta:
+      stars: 89
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2026-12-28T17:18:31.074206'
