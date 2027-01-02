@@ -3391,3 +3391,52 @@ ideas:
       source: github
       discovered_at: '2026-08-22T07:40:00'
       curated: true
+
+  - id: candidate_7shdcd77cb-ship-it_awesome-free-ai-apis
+    title: awesome-free-ai-apis
+    summary: 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers,
+      Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator —
+      by @AlStack
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - ai-agents
+    - awesome
+    - awesome-list
+    - claude-code
+    - developer-tools
+    source: https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis
+    status: candidate
+    _meta:
+      stars: 680
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2027-01-02T14:15:24.916450'
+  - id: candidate_garden-36_cyberpulse-cli
+    title: cyberpulse-cli
+    summary: ⚡ Cyberpunk-styled AI & system automation CLI tool for developers
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository
+    difficulty: medium
+    risk_level: medium
+    tags:
+    - automation
+    - cyberpunk
+    - terminal-tool
+    - terminal-tooling
+    - terminal-toolkit
+    source: https://github.com/garden-36/cyberpulse-cli
+    status: candidate
+    _meta:
+      stars: 148
+      source: github
+      query: ai saas OR llm tool language:python stars:>30
+      discovered_at: '2027-01-02T14:15:24.916467'
